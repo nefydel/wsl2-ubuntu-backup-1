@@ -1,0 +1,18 @@
+[project]
+name = "theconstitution"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "discord>=2.3.2",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.ruff.lint]
+# Extend the default ignore list to disable type-hinting rules
+ignore = [
+    "ANN",  # Disable all annotation rules (e.g., missing return type, missing argument type)
+    "TC",   # Disable type-checking optimization rules (e.g., moving imports into `if TYPE_CHECKING:`)
+    "PYI",  # Disable rules specific to .pyi files, if you work with them
+]

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>auth</title>
+	<link rel="stylesheet" href="./css/auth.css">
+</head>
+<body>
+	<form id="auth-area" action="/auth" method="POST">
+		<input class="credentials" id=name name="username" type="text" placeholder="username" autocomplete="username" pattern="^[A-Za-z0-9_]{3,9}$" required>
+		<input class="credentials" id=password name="password" type="password" placeholder="password" autocomplete="current-password" pattern="^[\w!@#$%^&*()\-_=+\[\]{}|;:,.<>?/`~]{6,72}$" required>
+		<input type="submit" name="action" value="login">
+		<input type="submit" name="action" value="register">
+	</form>
+</body>
+</html>

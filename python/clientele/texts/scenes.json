@@ -1,0 +1,68 @@
+{
+    "introduction#1": {
+        "lines": [
+            {
+                "speaker": "???",
+                "text": "That crest...",
+                "pause_after": 1.5
+            },
+            {
+                "speaker": "???",
+                "text": "... Ah, a blasphemer.",
+                "pause_after": 1
+            },
+            {
+                "speaker": "???",
+                "text": "!!?"
+            },
+            {
+                "speaker": "???",
+                "text": "Did you say 'blasphemer'?",
+                "pause_after": 0
+            },
+            {
+                "speaker": "???",
+                "text": "What's a blasphemer doing here!?",
+                "pause_after": 0
+            },
+            {
+                "speaker": "???",
+                "text": "Quiet, it might hear you..."
+            }
+        ],
+        "choices": [
+            {
+                "name": "glare",
+                "next": "introduction#1-glare",
+                "effects": {
+                    "reputation": {
+                        "faction_peter": -2
+                    }
+                }
+            },
+            {
+                "name": "ignore",
+                "next": "introduction#1-ignore"
+            }
+        ]
+    },
+    "introduction#1-glare": {
+        "lines": [
+            {
+                "text": "You glare at the other passengers."
+            },
+            {
+                "speaker": "???",
+                "text": "What are you looking at, huh?"
+            }
+        ]
+    },
+    "introduction#1-ignore": {
+        "lines": [
+            {
+                "speaker": "${player_name}",
+                "text": "..."
+            }
+        ]
+    }
+}

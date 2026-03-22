@@ -1,0 +1,173 @@
+{
+	"files.autoSave": "onWindowChange",
+	"liveServer.settings.donotShowInfoMsg": true,
+	"security.workspace.trust.untrustedFiles": "open",
+
+	"[html]": {
+		"editor.defaultFormatter": "prettier.prettier-vscode"
+	},
+	"[css]": {
+		"editor.defaultFormatter": "dbaeumer.vscode-eslint"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[yaml]": {
+		"editor.tabSize": 4,
+		"editor.autoIndent": "full",
+		"editor.insertSpaces": false
+	},
+	"[dockercompose]": {
+		"editor.tabSize": 4,
+		"editor.autoIndent": "full",
+		"editor.insertSpaces": false
+	},
+
+	"terminal.integrated.defaultProfile.windows": "Git Bash",
+	"terminal.integrated.allowMnemonics": true,
+	"javascript.suggest.completeFunctionCalls": true,
+	"chat.commandCenter.enabled": false,
+	"window.commandCenter": false,
+	"window.menuBarVisibility": "toggle",
+	"liveServer.settings.CustomBrowser": "firefox",
+	"liveServer.settings.host": "0.0.0.0",
+	"liveServer.settings.port": 3000,
+	"git.openRepositoryInParentFolders": "always",
+	"terminal.external.windowsExec": "C:\\WINDOWS\\System32\\powershell.exe",
+	"window.newWindowProfile": "C++",
+	"git.enableSmartCommit": true,
+
+	"breadcrumbs.enabled": false,
+
+	"files.trimTrailingWhitespace": true,
+	"files.insertFinalNewline": true,
+
+	// Prettier
+	"prettier.useTabs": true,
+	"prettier.tabWidth": 4,
+
+	// Editor
+	"editor.fontFamily": "Fira Code",
+	"editor.fontWeight": "400",
+	"editor.fontSize": 18,
+	"editor.fontLigatures": true,
+	"editor.lineHeight": 1.5,
+
+	"editor.autoClosingComments": "always",
+	"editor.autoClosingBrackets": "always",
+	"editor.autoClosingQuotes": "always",
+
+	"editor.stickyScroll.enabled": false,
+	"editor.stickyScroll.scrollWithEditor": false,
+
+	"editor.codeLens": false,
+	"editor.parameterHints.enabled": false,
+	"editor.quickSuggestions": {
+		"other": "off",
+		"strings": "off",
+	},
+
+	"editor.snippetSuggestions": "top",
+
+	"editor.tabCompletion": "on",
+	"editor.formatOnSave": true,
+
+	"editor.indentSize": "tabSize",
+	"editor.insertSpaces": false,
+
+	"editor.matchBrackets": "never",
+
+	"editor.mouseWheelZoom": true,
+	"editor.minimap.enabled": false,
+
+	"editor.cursorBlinking": "solid",
+	"editor.cursorStyle": "line",
+
+	"editor.defaultFormatter": "dbaeumer.vscode-eslint",
+
+	"editor.lineNumbers": "off",
+	"editor.showFoldingControls": "never",
+	"editor.guides.indentation": false,
+
+	"editor.renderWhitespace": "none",
+	"editor.renderLineHighlight": "all",
+	"editor.occurrencesHighlight": "off",
+
+	"editor.scrollbar.horizontal": "hidden",
+	"editor.scrollbar.vertical": "hidden",
+	"editor.overviewRulerBorder": false,
+	"editor.hideCursorInOverviewRuler": true,
+
+	// WorkBench
+	"workbench.colorTheme": "Ayu Dark",
+	"workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+
+	"workbench.activityBar.location": "hidden",
+	"workbench.secondarySideBar.defaultVisibility": "hidden",
+
+	"workbench.editor.showTabs": "single",
+	"workbench.sideBar.location": "right",
+
+	"workbench.statusBar.visible": false,
+	"workbench.layoutControl.enabled": false,
+	"workbench.panel.showLabels": false,
+	"workbench.tips.enabled": false,
+
+	"workbench.tree.renderIndentGuides": "none",
+	"workbench.tree.indent": 8,
+
+	"workbench.tree.enableStickyScroll": true,
+	"workbench.startupEditor": "none",
+	"workbench.externalBrowser": "firefox",
+	"workbench.settings.applyToAllProfiles": [
+		"C_Cpp_Runner.warnings"
+	],
+
+	"workbench.colorCustomizations": {
+		"editorCursor.background": "#000"
+	},
+
+	// Explorer
+	"explorer.compactFolders": false,
+	"explorer.confirmDelete": false,
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmPasteNative": false,
+	"explorer.decorations.badges": false,
+
+	// Window
+	"window.zoomLevel": 3,
+	"window.customTitleBarVisibility": "never",
+	"window.titleBarStyle": "native",
+	"custom-ui-style.electron": {
+		"titleBarStyle": "hidden",
+	},
+	"custom-ui-style.stylesheet": {
+		".notification-toast": "box-shadow: none !important",
+		".quick-input-widget.show-file-icons": "box-shadow: none !important",
+		".quick-input-widget": "top: 25vh !important",
+		".quick-input-list .scrollbar": "display: none",
+		".monaco-action-bar.quick-input-inline-action-bar": "display: none",
+		".editor-widget.find-widget": "box-shadow: none; border-radius: 4px",
+		".quick-input-titlebar": "background: #100B15 !important",
+		".monaco-workbench .part.editor > .content .editor-group-container > .title.title-border-bottom:after": "display: none",
+		".monaco-scrollable-element > .shadow.top": "display: none",
+		".sidebar .title-label": "padding: 0 !important",
+		".sidebar": "border: none !important",
+		".monaco-workbench .monaco-list:not(.element-focused):focus:before": "outline: none !important",
+		".monaco-list-row.focused": "outline: none !important",
+		".monaco-editor .scroll-decoration": "display: none",
+		".title-actions": "display: none !important",
+		".title.show-file-icons .label-container .monaco-icon-label.file-icon": "justify-content: center; padding: 0 !important",
+		".title .monaco-icon-label:after": "margin-right: 0",
+		".monaco-workbench .part.editor > .content .editor-group-container > .title > .label-container > .title-label": "padding-left: 60px"
+	},
+
+	"custom-ui-style.font.monospace": "Fira Code",
+	"custom-ui-style.font.sansSerif": "Fira Code",
+
+	// Emmet
+	"emmet.triggerExpansionOnTab": true,
+
+	// Extensions
+	"extensions.ignoreRecommendations": true
+}

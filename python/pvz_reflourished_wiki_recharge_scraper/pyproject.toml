@@ -1,0 +1,10 @@
+[project]
+name = "pvz-reflourished-wiki-recharge-scraper"
+version = "0.1.0"
+description = "Scrapes the Plants VS Zombies 2: Reflourished Mod's fandom.com wiki for plant recharge cooldowns for sorting."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bs4>=0.0.2",
+    "requests>=2.32.5",
+]

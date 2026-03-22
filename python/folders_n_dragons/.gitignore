@@ -1,0 +1,8 @@
+.env
+.venv/
+players.db
+resources/
+dungeons/
+__pycache__/
+*.pyc
+*.pyo
